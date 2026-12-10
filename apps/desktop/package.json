@@ -11,7 +11,7 @@
     "tauri": "tauri"
   },
   "dependencies": {
-    "@fontsource/press-start-2p": "^5.3.0",
+    "@fontsource/press-start-2p": "^5.3.1",
     "@proteus-int/contracts": "workspace:*",
     "@proteus-int/intelligence": "workspace:*",
     "@tauri-apps/api": "^2.10.1",
